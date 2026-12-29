@@ -1,0 +1,358 @@
+\documentclass[11pt,a4paper]{article}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{lmodern}
+\usepackage[margin=2.2cm]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{array}
+\usepackage{xcolor}
+\usepackage{listings}
+\usepackage[colorlinks=true,linkcolor=black,urlcolor=blue]{hyperref}
+
+\definecolor{listingbg}{RGB}{244,246,248}
+\definecolor{listingframe}{RGB}{68,84,106}
+\lstset{
+  basicstyle=\ttfamily\footnotesize,
+  backgroundcolor=\color{listingbg},
+  frame=single,
+  rulecolor=\color{listingframe},
+  breaklines=true,
+  showstringspaces=false,
+  columns=fullflexible,
+  keepspaces=true,
+  captionpos=t
+}
+\renewcommand{\lstlistingname}{Listing}
+\setlength{\parskip}{0.6em}
+\setlength{\parindent}{0pt}
+
+\begin{document}
+
+\begin{center}
+{\LARGE\bfseries PedestrianTrafficDSL: A Domain-Specific\\[0.3em] Language for a Smart Pedestrian Crossing\par}
+\vspace{1.2em}
+{\large Muhammad Hassan Iqbal and Ikhlaq Ahmad Makki\par}
+\vspace{0.8em}
+{\large December 29, 2026\par}
+\end{center}
+\vspace{1em}
+
+\begin{tabular}{@{}r l@{}}
+Type of work: & Model-Driven Software-Engineering project (Group\_09)\\
+Students: & Muhammad Hassan Iqbal, Ikhlaq Ahmad Makki\\
+Supervisor: & Ralph Maschotta\\
+Semester: & Winter semester 2026/2027\\
+\end{tabular}
+\vspace{1em}
+
+
+\noindent\textbf{Keywords:} model-driven engineering; domain-specific language; Ecore; Sirius; Acceleo; Arduino; Wokwi
+
+
+\begin{abstract}
+
+This report documents \textit{PedestrianTrafficDSL}, a domain-specific language (DSL) for a smart pedestrian crossing (zebra crossing) built with Eclipse modelling technologies. Instead of writing Arduino code by hand, the system structure --- board, components, pins and wiring --- and its behaviour --- traffic states, signal outputs and transitions --- are modelled graphically. The language is defined by an Ecore metamodel with twelve classes and two enumerations, edited through two Sirius diagrams (a Structure Diagram and a Behavior Diagram), and checked by five semantic validation rules. An Acceleo generator transforms a model into a complete Arduino sketch. The example model \textit{ZebraCrossingSystem} wires a pedestrian button, three LEDs and a buzzer to an Arduino Uno and cycles through three states: vehicle green, vehicle yellow, and pedestrian walk. Both diagrams validate with zero problems on the example, and the generated code was verified in the Wokwi simulator, where the full cycle --- green, button press, yellow for two seconds, red with buzzer for five seconds, back to green --- behaved as modelled.
+
+
+\end{abstract}
+
+\tableofcontents
+
+
+\section{Motivation and Scenario}
+
+A smart pedestrian crossing (zebra crossing) is modelled with a domain-specific language (DSL). Instead of writing Arduino code by hand, the system structure (board, components, pins, wiring) and behaviour (traffic states, signal outputs, transitions) are modelled graphically. Arduino code is generated from the model and tested in the Wokwi simulator.
+
+
+The scenario separates the two concerns that a hand-written sketch mixes together. The \textit{structure} describes which hardware exists and how it is wired: an Arduino Uno board, a pushbutton as the only sensor, and three LEDs plus a buzzer as actuators, each connected to a digital pin. The \textit{behaviour} describes how the crossing reacts over time: vehicles normally see green; when a pedestrian presses the button, the signal changes to yellow and then to red while the buzzer sounds, before returning to green. Modelling both views in one language keeps pin assignments, state durations and output values consistent, because the generated code is derived from a single model rather than maintained by hand.
+
+
+\section{Metamodel (Ecore)}
+
+The abstract syntax is defined in the project \texttt{PedestrianTrafficDSL.metamodel}, in the package \texttt{metamodel} with namespace URI \texttt{http://www.example.org/metamodel}. It contains twelve classes and two enumerations, connected by six inheritance links to the abstract class \texttt{NamedElement}, eleven compositions and five plain references.
+
+
+\begin{table}[htbp]
+\centering
+\caption{Classes of the metamodel, grouped by concern.}
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\toprule
+\textbf{Group} & \textbf{Classes} \\
+\midrule
+Common & \texttt{NamedElement} (abstract), \texttt{SystemModel} \\
+Structure & \texttt{SystemStructure}, \texttt{Board}, \texttt{Component}, \texttt{PinGroup}, \texttt{Pin}, \texttt{Connection} \\
+Behaviour & \texttt{SystemBehavior}, \texttt{TrafficState}, \texttt{StateTransition}, \texttt{SignalOutput} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/metamodel.png}
+\caption{Metamodel of PedestrianTrafficDSL (Ecore). The abstract class NamedElement (top left) is the supertype of the named classes; compositions (filled diamonds) build the structure and behaviour parts, plain references wire pins, actuators and transition targets, and the two enumerations ComponentType and PinType (right) type components and pins.}
+\end{figure}
+
+
+The enumerations are \texttt{ComponentType} (\texttt{DIGITAL\_SENSOR}, \texttt{ANALOG\_SENSOR}, \texttt{DIGITAL\_ACTOR}, \texttt{ANALOG\_ACTOR}) and \texttt{PinType} (\texttt{DIGITAL\_IN}, \texttt{DIGITAL\_OUT}, \texttt{ANALOG\_IN}, \texttt{ANALOG\_OUT}, \texttt{INTERRUPT}, \texttt{GND}, \texttt{VCC\_5V}, \texttt{VCC\_3\_3V}). Figure 1 shows the complete metamodel. The key attributes are \texttt{Component.type}, \texttt{Pin.pinNr}, \texttt{Pin.type}, \texttt{TrafficState.isInitial}, \texttt{TrafficState.durationMs}, \texttt{StateTransition.onButtonPress} and \texttt{SignalOutput.value}. Cross-references link the two views: \texttt{Connection.src} and \texttt{Connection.target} wire component pins to board pins, \texttt{SignalOutput.actuator} states which component a state switches, and \texttt{StateTransition.target} and \texttt{StateTransition.trigger} define where a transition leads and which sensor triggers it.
+
+
+\section{Graphical Editor (Sirius)}
+
+The concrete syntax is defined in the project \texttt{PedestrianTrafficDSL.design} as the viewpoint \texttt{PedestrianTrafficDSLViewpoint} for model files with the extension \texttt{metamodel}. It provides two diagrams over the same model, with creation tools for all elements.
+
+
+\subsection{Structure Diagram}
+
+The Structure Diagram shows \texttt{Board} and \texttt{Component} containers with \texttt{PinGroup} and \texttt{Pin} subnodes. The pin subnodes use Free Form children presentation so that pins can serve as edge endpoints; \texttt{Connection} edges then run between component pins and board pins. Labels show the name, pin number and pin type, for example \textit{Signal - 8 - DIGITAL\_OUT} on the green LED. The Create Connection tool uses Change Context to \texttt{SystemStructure}, so each new \texttt{Connection} instance is created in the structure part of the model. Figure 2 shows the diagram for the example model of Section 5.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/structure.png}
+\caption{Structure Diagram of the example model. The Arduino Uno (left) exposes the digital pins D2 and D8--D11; each component is wired to one board pin by a Connection edge between the component Signal pin and the board pin.}
+\end{figure}
+
+
+\subsection{Behavior Diagram}
+
+The Behavior Diagram shows \texttt{TrafficState} containers with \texttt{SignalOutput} subnodes labelled \textit{actuator = value}, connected by \texttt{StateTransition} edges. State labels show the name and the duration in milliseconds in bold, and transition labels distinguish the two trigger kinds: \textit{button press} for a transition whose \texttt{onButtonPress} attribute is set, and \textit{after delay} for a timed transition. Figure 3 shows the three states of the example.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=\textwidth]{figures/behavior.png}
+\caption{Behavior Diagram of the example model. Each state lists all four actuator outputs; the button press leaves the initial green state (0 ms) for yellow (2000 ms), and the timed transitions continue to pedestrian walk (5000 ms) and back to green.}
+\end{figure}
+
+
+\section{Validation Rules}
+
+Two Sirius validation sets check the well-formedness of a model beyond what the metamodel itself enforces. \texttt{BehaviorValidation} guards the state machine, and \texttt{StructureValidation} guards the wiring. Table 2 lists the five semantic rules with their severity levels.
+
+
+\begin{table}[htbp]
+\centering
+\caption{Semantic validation rules of the two diagrams.}
+\begin{tabularx}{\textwidth}{@{}XXX@{}}
+\toprule
+\textbf{Validation set} & \textbf{Rule} & \textbf{Level} \\
+\midrule
+\texttt{BehaviorValidation} & Exactly one initial state & Error \\
+\texttt{BehaviorValidation} & Every state has a transition & Error \\
+\texttt{BehaviorValidation} & Every state has outputs & Warning \\
+\texttt{StructureValidation} & Every component has a pin & Error \\
+\texttt{StructureValidation} & Board pin numbers are unique & Error \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+The rules catch the mistakes that would otherwise surface only in generated code: a behaviour without a unique starting state, a dead-end state with no outgoing transition, a state that switches nothing, a component that cannot be wired, and two board pins sharing one number. On the example model of the next section, both diagrams validate with zero problems.
+
+
+\section{Example Model}
+
+The example lives in the project \texttt{PedestrianTrafficDSL.example} as the model \texttt{ZebraCrossingSystem.metamodel}, containing one \texttt{SystemModel} with its structure and behaviour. Its hardware is summarised in Table 3 and its state cycle in Table 4; Figures 2 and 3 show the same model in the two diagrams.
+
+
+\begin{table}[htbp]
+\centering
+\caption{Hardware of the example model (board: Arduino Uno).}
+\begin{tabularx}{\textwidth}{@{}XXXX@{}}
+\toprule
+\textbf{Component} & \textbf{Type} & \textbf{Board pin} & \textbf{Pin type} \\
+\midrule
+\texttt{PedestrianButton} & \texttt{DIGITAL\_SENSOR} & D2 & \texttt{DIGITAL\_IN} \\
+\texttt{GreenLED} & \texttt{DIGITAL\_ACTOR} & D8 & \texttt{DIGITAL\_OUT} \\
+\texttt{YellowLED} & \texttt{DIGITAL\_ACTOR} & D9 & \texttt{DIGITAL\_OUT} \\
+\texttt{RedLED} & \texttt{DIGITAL\_ACTOR} & D10 & \texttt{DIGITAL\_OUT} \\
+\texttt{Buzzer} & \texttt{DIGITAL\_ACTOR} & D11 & \texttt{DIGITAL\_OUT} \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{table}[htbp]
+\centering
+\caption{States of the example model. Each state defines all four actuator outputs.}
+\begin{tabularx}{\textwidth}{@{}XXXX@{}}
+\toprule
+\textbf{State} & \textbf{Duration} & \textbf{Outputs on} & \textbf{Leaves via} \\
+\midrule
+\texttt{State\_VehicleGreen} (initial) & 0 ms & GreenLED & button press \\
+\texttt{State\_VehicleYellow} & 2000 ms & YellowLED & after delay \\
+\texttt{State\_PedestrianWalk} & 5000 ms & RedLED, Buzzer & after delay, back to VehicleGreen \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\section{Code Generator (Acceleo)}
+
+The generator is the project \texttt{PedestrianTrafficDSL.generator} with the template \texttt{generateSystem} in \texttt{generate.mtl}. It is a main template on \texttt{SystemModel} and writes the output file \texttt{<SystemName>.ino}. The generator emits pin constants from the component pins, an enumeration of the states, the initial state, \texttt{setup()} pin modes (\texttt{INPUT} for a \texttt{DIGITAL\_SENSOR}, \texttt{OUTPUT} otherwise), and a \texttt{loop()} with a \texttt{switch} over the states: a \texttt{digitalWrite} for each \texttt{SignalOutput}, button-press transitions as \texttt{digitalRead} checks, and timed transitions as \texttt{delay(durationMs)}. For standalone generation, \texttt{Generate.registerPackages} registers \texttt{pedestriantrafficdsl.metamodel.MetamodelPackage}; the generator is run as a Java Application with the example model as input. Listing 1 (next page) shows the full sketch generated for the example.
+
+
+\begin{lstlisting}[caption={Generated Arduino sketch ZebraCrossingSystem.ino for the example model}]
+// Generated by PedestrianTrafficDSL
+// System: ZebraCrossingSystem
+
+const int PEDESTRIANBUTTON_PIN = 2;
+const int GREENLED_PIN = 8;
+const int YELLOWLED_PIN = 9;
+const int REDLED_PIN = 10;
+const int BUZZER_PIN = 11;
+
+enum State {
+  STATE_VEHICLEGREEN, STATE_VEHICLEYELLOW, STATE_PEDESTRIANWALK
+};
+
+State currentState = STATE_VEHICLEGREEN;
+
+void setup() {
+  pinMode(PEDESTRIANBUTTON_PIN, INPUT);
+  pinMode(GREENLED_PIN, OUTPUT);
+  pinMode(YELLOWLED_PIN, OUTPUT);
+  pinMode(REDLED_PIN, OUTPUT);
+  pinMode(BUZZER_PIN, OUTPUT);
+}
+
+void loop() {
+  switch (currentState) {
+    case STATE_VEHICLEGREEN:
+      digitalWrite(GREENLED_PIN, HIGH);
+      digitalWrite(YELLOWLED_PIN, LOW);
+      digitalWrite(REDLED_PIN, LOW);
+      digitalWrite(BUZZER_PIN, LOW);
+      if (digitalRead(PEDESTRIANBUTTON_PIN) == HIGH) {
+        currentState = STATE_VEHICLEYELLOW;
+      }
+      break;
+    case STATE_VEHICLEYELLOW:
+      digitalWrite(GREENLED_PIN, LOW);
+      digitalWrite(YELLOWLED_PIN, HIGH);
+      digitalWrite(REDLED_PIN, LOW);
+      digitalWrite(BUZZER_PIN, LOW);
+      delay(2000);
+      currentState = STATE_PEDESTRIANWALK;
+      break;
+    case STATE_PEDESTRIANWALK:
+      digitalWrite(GREENLED_PIN, LOW);
+      digitalWrite(YELLOWLED_PIN, LOW);
+      digitalWrite(REDLED_PIN, HIGH);
+      digitalWrite(BUZZER_PIN, HIGH);
+      delay(5000);
+      currentState = STATE_VEHICLEGREEN;
+      break;
+  }
+}
+\end{lstlisting}
+
+
+The generated \texttt{ZebraCrossingSystem.ino} contains the pins 2, 8, 9, 10 and 11, the correct pin modes, the three-state switch, the button transition, and the delays of 2000 ms and 5000 ms --- exactly the values modelled in Tables 3 and 4. No part of the sketch is edited by hand; changing a pin number, a duration or an output in the model and regenerating is sufficient to update the code.
+
+
+\section{Simulation Test (Wokwi)}
+
+The generated sketch was tested in the Wokwi simulator in the project \textit{PedestrianTrafficDSL - ZebraCrossingSystem}, available at \url{https://wokwi.com/projects/484774473847723009}. The simulated circuit consists of an Arduino Uno, a pushbutton on D2 (5 V with a 10 k$\Omega$ pull-down resistor), green, yellow and red LEDs on D8, D9 and D10 with 220 $\Omega$ resistors, and a buzzer on D11 --- the wiring of Table 3. Figure 4 shows the running simulation in the initial state, with the green LED lit.
+
+
+\begin{figure}[htbp]
+\centering
+\includegraphics[width=0.85\textwidth]{figures/wokwi.png}
+\caption{Wokwi simulation circuit of the generated sketch, initial state with the green LED (top right) lit. Pushbutton on D2, green/yellow/red LEDs on D8/D9/D10, buzzer on D11.}
+\end{figure}
+
+\noindent Wokwi project: \url{https://wokwi.com/projects/484774473847723009}
+
+
+The full cycle was verified: the green LED is on, a button press starts the sequence, the yellow LED lights for two seconds, then the red LED and the buzzer are on for five seconds, and the system returns to green. The observed behaviour matches the modelled states and durations, which closes the chain from metamodel and graphical editor through validation and code generation to executable, tested code.
+
+
+\section{Lessons Learned}
+
+\begin{itemize}
+\item Sirius pin subnodes must use Free Form children presentation; List presentation makes pins non-selectable text and edges cannot connect to them.
+\item Edge creation tools need the correct Change Context so that the \texttt{Connection} instance is created in \texttt{SystemStructure}.
+\item Label expressions belong in the style, not in Semantic Candidates (\texttt{aql:self.pins}).
+\item Acceleo standalone generation needs the metamodel package registered in \texttt{registerPackages} and a MANIFEST dependency on the metamodel project.
+\end{itemize}
+
+\appendix
+
+\section{Project Structure and Acceleo Template}
+
+The implementation consists of four Eclipse projects:
+
+
+\begin{table}[htbp]
+\centering
+\begin{tabularx}{\textwidth}{@{}l X@{}}
+\toprule
+\textbf{Project} & \textbf{Contents} \\
+\midrule
+\texttt{PedestrianTrafficDSL.metamodel} & Ecore metamodel (Figure 1), with generated model, edit and editor code \\
+\texttt{PedestrianTrafficDSL.design} & Sirius viewpoint with Structure and Behavior Diagrams, creation tools and validation rules \\
+\texttt{PedestrianTrafficDSL.example} & Example model \texttt{ZebraCrossingSystem.metamodel} (Figures 2 and 3) \\
+\texttt{PedestrianTrafficDSL.generator} & Acceleo generator (\texttt{generate.mtl}, \texttt{Generate.java}) producing the Arduino sketch of Listing 1 \\
+\bottomrule
+\end{tabularx}
+\end{table}
+
+
+\begin{lstlisting}[caption={Key parts of the Acceleo template generate.mtl in PedestrianTrafficDSL.generator (state-enum generation omitted)}]
+[comment encoding = UTF-8 /]
+[module generate('http://www.example.org/metamodel')/]
+
+[template public generateSystem(aSystemModel : SystemModel)]
+[comment @main/]
+[file (aSystemModel.name + '.ino', false, 'UTF-8')]
+// Generated by PedestrianTrafficDSL
+// System: [aSystemModel.name/]
+
+[for (component : Component |
+      aSystemModel.systemStructure->first().components)]
+const int [component.name.toUpper()/]_PIN =
+    [component.pinGroups->first().pins->first().pinNr/];
+[/for]
+[comment ... state enum and initial state ... /]
+
+void setup() {
+[for (component : Component |
+      aSystemModel.systemStructure->first().components)]
+  pinMode([component.name.toUpper()/]_PIN,
+    [if (component.type = ComponentType::DIGITAL_SENSOR)]INPUT[else]OUTPUT[/if]);
+[/for]
+}
+
+void loop() {
+  switch (currentState) {
+[for (state : TrafficState |
+      aSystemModel.systemBehavior->first().states)]
+    case [state.name.toUpper()/]:
+[for (output : SignalOutput | state.outputs)]
+      digitalWrite([output.actuator.name.toUpper()/]_PIN,
+                   [if (output.value)]HIGH[else]LOW[/if]);
+[/for]
+[for (transition : StateTransition | state.transitions)]
+[if (transition.onButtonPress)]
+      if (digitalRead([transition.trigger.name.toUpper()/]_PIN) == HIGH) {
+        currentState = [transition.target.name.toUpper()/];
+      }
+[else]
+      delay([state.durationMs/]);
+      currentState = [transition.target.name.toUpper()/];
+[/if]
+[/for]
+      break;
+[/for]
+  }
+}
+[/file]
+[/template]
+\end{lstlisting}
+
+
+\end{document}
