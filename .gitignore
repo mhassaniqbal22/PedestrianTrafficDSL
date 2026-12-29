@@ -1,0 +1,12 @@
+# Eclipse workspace metadata
+.metadata/
+runtime-EclipseApplication/
+.recommenders/
+
+# Java build output
+bin/
+*.class
+
+# OS files
+.DS_Store
+Thumbs.db

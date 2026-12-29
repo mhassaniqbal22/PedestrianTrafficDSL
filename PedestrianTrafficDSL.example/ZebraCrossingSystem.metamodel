@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<metamodel:SystemModel xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:metamodel="http://www.example.org/metamodel" name="ZebraCrossingSystem">
+  <systemStructure>
+    <board name="Arduino Uno">
+      <pinGroups name="Digital Pins">
+        <pins name="D2" pinNr="2"/>
+        <pins name="D8" pinNr="8" type="DIGITAL_OUT"/>
+        <pins name="D9" pinNr="9" type="DIGITAL_OUT"/>
+        <pins name="D10" pinNr="10" type="DIGITAL_OUT"/>
+        <pins name="D11" pinNr="11" type="DIGITAL_OUT"/>
+      </pinGroups>
+    </board>
+    <components name="PedestrianButton">
+      <pinGroups name="Pins">
+        <pins name="Signal" pinNr="2"/>
+      </pinGroups>
+    </components>
+    <components name="GreenLED" type="DIGITAL_ACTOR">
+      <pinGroups name="Pins">
+        <pins name="Signal" pinNr="8" type="DIGITAL_OUT"/>
+      </pinGroups>
+    </components>
+    <components name="YellowLED" type="DIGITAL_ACTOR">
+      <pinGroups name="Pins">
+        <pins name="Signal" pinNr="9" type="DIGITAL_OUT"/>
+      </pinGroups>
+    </components>
+    <components name="RedLED" type="DIGITAL_ACTOR">
+      <pinGroups name="Pins">
+        <pins name="Signal" pinNr="10" type="DIGITAL_OUT"/>
+      </pinGroups>
+    </components>
+    <components name="Buzzer" type="DIGITAL_ACTOR">
+      <pinGroups name="Pins">
+        <pins name="Signal" pinNr="11" type="DIGITAL_OUT"/>
+      </pinGroups>
+    </components>
+    <connections src="//@systemStructure.0/@components.0/@pinGroups.0/@pins.0" target="//@systemStructure.0/@board/@pinGroups.0/@pins.0"/>
+    <connections src="//@systemStructure.0/@components.1/@pinGroups.0/@pins.0" target="//@systemStructure.0/@board/@pinGroups.0/@pins.1"/>
+    <connections src="//@systemStructure.0/@components.2/@pinGroups.0/@pins.0" target="//@systemStructure.0/@board/@pinGroups.0/@pins.2"/>
+    <connections src="//@systemStructure.0/@components.3/@pinGroups.0/@pins.0" target="//@systemStructure.0/@board/@pinGroups.0/@pins.3"/>
+    <connections src="//@systemStructure.0/@components.4/@pinGroups.0/@pins.0" target="//@systemStructure.0/@board/@pinGroups.0/@pins.4"/>
+  </systemStructure>
+  <systemBehavior>
+    <states name="State_VehicleGreen" isInitial="true">
+      <transitions target="//@systemBehavior.0/@states.1" trigger="//@systemStructure.0/@components.0" onButtonPress="true"/>
+      <outputs actuator="//@systemStructure.0/@components.1" value="true"/>
+      <outputs actuator="//@systemStructure.0/@components.2"/>
+      <outputs actuator="//@systemStructure.0/@components.3"/>
+      <outputs actuator="//@systemStructure.0/@components.4"/>
+    </states>
+    <states name="State_VehicleYellow" durationMs="2000">
+      <transitions target="//@systemBehavior.0/@states.2"/>
+      <outputs actuator="//@systemStructure.0/@components.1"/>
+      <outputs actuator="//@systemStructure.0/@components.2" value="true"/>
+      <outputs actuator="//@systemStructure.0/@components.3"/>
+      <outputs actuator="//@systemStructure.0/@components.4"/>
+    </states>
+    <states name="State_PedestrianWalk" durationMs="5000">
+      <transitions target="//@systemBehavior.0/@states.0"/>
+      <outputs actuator="//@systemStructure.0/@components.1"/>
+      <outputs actuator="//@systemStructure.0/@components.2"/>
+      <outputs actuator="//@systemStructure.0/@components.3" value="true"/>
+      <outputs actuator="//@systemStructure.0/@components.4" value="true"/>
+    </states>
+  </systemBehavior>
+</metamodel:SystemModel>

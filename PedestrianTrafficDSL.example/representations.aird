@@ -1,0 +1,840 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<xmi:XMI xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:diagram="http://www.eclipse.org/sirius/diagram/1.1.0" xmlns:metamodel="http://www.example.org/metamodel" xmlns:notation="http://www.eclipse.org/gmf/runtime/1.0.3/notation" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:viewpoint="http://www.eclipse.org/sirius/1.1.0" xsi:schemaLocation="http://www.eclipse.org/sirius/description/1.1.0 http://www.eclipse.org/sirius/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description http://www.eclipse.org/sirius/diagram/description/style/1.1.0 http://www.eclipse.org/sirius/diagram/1.1.0#//description/style">
+  <viewpoint:DAnalysis uid="_w0NBYAOSEfK2Ou-pIZ1NkQ" selectedViews="_8X5fUAOYEfKpb4s9oR5dYA" version="15.4.1.202403191723">
+    <semanticResources>ZebraCrossingSystem.metamodel</semanticResources>
+    <ownedViews xmi:type="viewpoint:DView" uid="_8X5fUAOYEfKpb4s9oR5dYA">
+      <viewpoint xmi:type="description:Viewpoint" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']"/>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_8ZjFIAOYEfKpb4s9oR5dYA" name="Structure Diagram" repPath="#_8YqUUAOYEfKpb4s9oR5dYA" changeId="1798571060340">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']"/>
+        <target xmi:type="metamodel:SystemStructure" href="ZebraCrossingSystem.metamodel#//@systemStructure.0"/>
+      </ownedRepresentationDescriptors>
+      <ownedRepresentationDescriptors xmi:type="viewpoint:DRepresentationDescriptor" uid="_8fYAUAOYEfKpb4s9oR5dYA" name="Behavior Diagram" repPath="#_8fWyMAOYEfKpb4s9oR5dYA" changeId="1798572137861">
+        <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']"/>
+        <target xmi:type="metamodel:SystemBehavior" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0"/>
+      </ownedRepresentationDescriptors>
+    </ownedViews>
+  </viewpoint:DAnalysis>
+  <diagram:DSemanticDiagram uid="_8YqUUAOYEfKpb4s9oR5dYA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_8bMD4AOYEfKpb4s9oR5dYA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_8bMD4QOYEfKpb4s9oR5dYA" type="Sirius" element="_8YqUUAOYEfKpb4s9oR5dYA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_LrHxwAOZEfKpb4s9oR5dYA" type="2002" element="_LqwlYAOZEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_LrK1EAOZEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_LrN4YAOZEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_XEVFsAOZEfKpb4s9oR5dYA" type="3008" element="_DCNKcAO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_XEVswAOZEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_XEWT0AOZEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1OtokAO4EfKyJ7X3d5QWfQ" type="3007" element="_1NYy4AO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1O4nsAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1O4nsQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PKUgAO4EfKyJ7X3d5QWfQ" type="3003" element="_1NgHoAO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PKUgQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PKUggO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1OtokQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1OtokgO4EfKyJ7X3d5QWfQ" x="7" y="30" width="373" height="36"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_1PC_wAO4EfKyJ7X3d5QWfQ" type="3007" element="_1NlAIAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PDm0AO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PDm0QO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PK7kAO4EfKyJ7X3d5QWfQ" type="3003" element="_1NlAIQO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PK7kQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PK7kgO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PC_wQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PC_wgO4EfKyJ7X3d5QWfQ" x="7" y="78" width="373" height="36"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_1PDm0gO4EfKyJ7X3d5QWfQ" type="3007" element="_1NlnMQO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PGDEAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PGDEQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PLioAO4EfKyJ7X3d5QWfQ" type="3003" element="_1NmOQAO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PLioQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PLiogO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PDm0wO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PDm1AO4EfKyJ7X3d5QWfQ" x="7" y="126" width="373" height="36"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_1PHRMAO4EfKyJ7X3d5QWfQ" type="3007" element="_1Nm1UAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PIfUAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PIfUQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PMJsAO4EfKyJ7X3d5QWfQ" type="3003" element="_1Nm1UQO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PMJsQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PMJsgO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PHRMQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PHRMgO4EfKyJ7X3d5QWfQ" x="7" y="176" width="373" height="36"/>
+                </children>
+                <children xmi:type="notation:Node" xmi:id="_1PJGYAO4EfKyJ7X3d5QWfQ" type="3007" element="_1NncYAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PJGYwO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PJGZAO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PMwwAO4EfKyJ7X3d5QWfQ" type="3003" element="_1NncYQO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PMwwQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PMwwgO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PJGYQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PJGYgO4EfKyJ7X3d5QWfQ" x="7" y="222" width="373" height="36"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_XEWT0QOZEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_XEWT0gOZEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_XEVFsQOZEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_XEVFsgOZEfKpb4s9oR5dYA" x="7" y="42" width="399" height="291"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_LrN4YQOZEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_LrN4YgOZEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_LrHxwQOZEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_LrHxwgOZEfKpb4s9oR5dYA" x="120" y="108" width="423" height="363"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_Rgu9cAOdEfKpb4s9oR5dYA" type="2002" element="_RgqE8AOdEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_RgwLkAOdEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_RgwLkQOdEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_xYbu0AOdEfKpb4s9oR5dYA" type="3008" element="_DCp2YAO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_xYbu0wOdEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_xYbu1AOdEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1PNX0AO4EfKyJ7X3d5QWfQ" type="3007" element="_1NuxIAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PN-4AO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PN-4QO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PN-4gO4EfKyJ7X3d5QWfQ" type="3003" element="_1Nv_QAO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1POl8AO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1POl8QO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PNX0QO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PNX0gO4EfKyJ7X3d5QWfQ" x="7" y="20" width="277" height="36"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_xYbu1QOdEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_xYbu1gOdEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_xYbu0QOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_xYbu0gOdEfKpb4s9oR5dYA" x="7" y="30" width="303"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_RgwLkgOdEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_RgwLkwOdEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_Rgu9cQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_Rgu9cgOdEfKpb4s9oR5dYA" x="636" y="36" width="327"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_TKqIoAOdEfKpb4s9oR5dYA" type="2002" element="_TKkpEAOdEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_TKqIowOdEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_TKqIpAOdEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_yTawYAOdEfKpb4s9oR5dYA" type="3008" element="_DC2qsAO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_yTbXcAOdEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_yTbXcQOdEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1PRCMAO4EfKyJ7X3d5QWfQ" type="3007" element="_1NxNYgO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PSQUAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PSQUQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PS3YAO4EfKyJ7X3d5QWfQ" type="3003" element="_1Nx0cAO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PS3YQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PS3YgO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PRCMQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PRCMgO4EfKyJ7X3d5QWfQ" x="7" y="20" width="277" height="35"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_yTbXcgOdEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_yTbXcwOdEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_yTawYQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_yTawYgOdEfKpb4s9oR5dYA" x="7" y="30" width="315" height="75"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_TKqIpQOdEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_TKqIpgOdEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_TKqIoQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_TKqIogOdEfKpb4s9oR5dYA" x="1020" y="64" width="314" height="123"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_UPaKMAOdEfKpb4s9oR5dYA" type="2002" element="_UPUDkAOdEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_UPaxQAOdEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_UPaxQQOdEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_ynMA8AOdEfKpb4s9oR5dYA" type="3008" element="_DDC38AO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_ynMoAAOdEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_ynMoAQOdEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1PUFgAO4EfKyJ7X3d5QWfQ" type="3007" element="_1NzCkAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PUskAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PUskQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PVToAO4EfKyJ7X3d5QWfQ" type="3003" element="_1NzCkQO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PVToQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PVTogO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PUFgQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PUFggO4EfKyJ7X3d5QWfQ" x="7" y="20" width="277" height="36"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_ynMoAgOdEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_ynMoAwOdEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_ynMA8QOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_ynMA8gOdEfKpb4s9oR5dYA" x="7" y="30" width="303"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_UPaxQgOdEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_UPaxQwOdEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_UPaKMQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_UPaKMgOdEfKpb4s9oR5dYA" x="636" y="240" width="327"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_VbSugAOdEfKpb4s9oR5dYA" type="2002" element="_VbPEIAOdEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_VbTVkAOdEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_VbTVkQOdEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_y5RPcAOdEfKpb4s9oR5dYA" type="3008" element="_DDI-kAO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_y5RPcwOdEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_y5R2gAOdEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1PVTowO4EfKyJ7X3d5QWfQ" type="3007" element="_1N3UAAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PV6sAO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PV6sQO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PXI0AO4EfKyJ7X3d5QWfQ" type="3003" element="_1N37EAO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PXI0QO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PXI0gO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PVTpAO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PVTpQO4EfKyJ7X3d5QWfQ" x="7" y="32" width="265" height="36"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_y5R2gQOdEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_y5R2ggOdEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_y5RPcQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_y5RPcgOdEfKpb4s9oR5dYA" x="7" y="30" width="294" height="87"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_VbTVkgOdEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_VbTVkwOdEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_VbSugQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_VbSuggOdEfKpb4s9oR5dYA" x="1020" y="340"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_YnOfAAOdEfKpb4s9oR5dYA" type="2002" element="_YnGjMAOdEfKpb4s9oR5dYA">
+          <children xmi:type="notation:Node" xmi:id="_YnPGEAOdEfKpb4s9oR5dYA" type="5006"/>
+          <children xmi:type="notation:Node" xmi:id="_YnPGEQOdEfKpb4s9oR5dYA" type="7001">
+            <children xmi:type="notation:Node" xmi:id="_z0PC4AOdEfKpb4s9oR5dYA" type="3008" element="_DDNQAAO1EfKo6-o2ebMkXg">
+              <children xmi:type="notation:Node" xmi:id="_z0PC4wOdEfKpb4s9oR5dYA" type="5005"/>
+              <children xmi:type="notation:Node" xmi:id="_z0Pp8AOdEfKpb4s9oR5dYA" type="7002">
+                <children xmi:type="notation:Node" xmi:id="_1PXv4AO4EfKyJ7X3d5QWfQ" type="3007" element="_1N5JMAO4EfKyJ7X3d5QWfQ">
+                  <children xmi:type="notation:Node" xmi:id="_1PYW8AO4EfKyJ7X3d5QWfQ" type="5003">
+                    <layoutConstraint xmi:type="notation:Location" xmi:id="_1PYW8QO4EfKyJ7X3d5QWfQ" y="5"/>
+                  </children>
+                  <children xmi:type="notation:Node" xmi:id="_1PY-AAO4EfKyJ7X3d5QWfQ" type="3003" element="_1N5JMQO4EfKyJ7X3d5QWfQ">
+                    <styles xmi:type="notation:ShapeStyle" xmi:id="_1PY-AQO4EfKyJ7X3d5QWfQ" fontName="Segoe UI"/>
+                    <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PY-AgO4EfKyJ7X3d5QWfQ"/>
+                  </children>
+                  <styles xmi:type="notation:ShapeStyle" xmi:id="_1PXv4QO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+                  <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1PXv4gO4EfKyJ7X3d5QWfQ" x="7" y="20" width="277" height="36"/>
+                </children>
+                <styles xmi:type="notation:SortingStyle" xmi:id="_z0Pp8QOdEfKpb4s9oR5dYA"/>
+                <styles xmi:type="notation:FilteringStyle" xmi:id="_z0Pp8gOdEfKpb4s9oR5dYA"/>
+              </children>
+              <styles xmi:type="notation:ShapeStyle" xmi:id="_z0PC4QOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Bounds" xmi:id="_z0PC4gOdEfKpb4s9oR5dYA" x="7" y="30" width="303"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_YnPGEgOdEfKpb4s9oR5dYA"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_YnPGEwOdEfKpb4s9oR5dYA"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_YnOfAQOdEfKpb4s9oR5dYA" fontName="Segoe UI" fontHeight="12" bold="true"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_YnOfAgOdEfKpb4s9oR5dYA" x="636" y="432" width="327"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_8bMD4gOYEfKpb4s9oR5dYA"/>
+        <edges xmi:type="notation:Edge" xmi:id="_1P3fIAO4EfKyJ7X3d5QWfQ" type="4001" element="_1OHLoAO4EfKyJ7X3d5QWfQ" source="_1PNX0AO4EfKyJ7X3d5QWfQ" target="_1OtokAO4EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_1P57YAO4EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1P57YQO4EfKyJ7X3d5QWfQ" x="5" y="1"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1P8XoAO4EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1P8XoQO4EfKyJ7X3d5QWfQ" x="-3" y="22"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1P8-sAO4EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1P8-sQO4EfKyJ7X3d5QWfQ" x="-3" y="19"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1P3fIQO4EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1P3fIgO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1P3fIwO4EfKyJ7X3d5QWfQ" points="[-5, 3, 144, -96]$[-148, 98, 1, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QIk4AO4EfKyJ7X3d5QWfQ" id="(0.018050541516245487,0.3611111111111111)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QIk4QO4EfKyJ7X3d5QWfQ" id="(0.9973190348525469,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_1QJL8AO4EfKyJ7X3d5QWfQ" type="4001" element="_1OPHcgO4EfKyJ7X3d5QWfQ" source="_1PRCMAO4EfKyJ7X3d5QWfQ" target="_1PC_wAO4EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_1QJL9AO4EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QJL9QO4EfKyJ7X3d5QWfQ" x="12" y="17"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QJzAAO4EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QJzAQO4EfKyJ7X3d5QWfQ" x="25"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QJzAgO4EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QJzAwO4EfKyJ7X3d5QWfQ" x="6" y="-9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1QJL8QO4EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1QJL8gO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1QJL8wO4EfKyJ7X3d5QWfQ" points="[-31, 6, 529, -103]$[-558, 108, 2, -1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QKaEAO4EfKyJ7X3d5QWfQ" id="(0.11191335740072202,0.5142857142857142)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QKaEQO4EfKyJ7X3d5QWfQ" id="(0.9946380697050938,0.3611111111111111)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_1QKaEgO4EfKyJ7X3d5QWfQ" type="4001" element="_1OPuhAO4EfKyJ7X3d5QWfQ" source="_1PUFgAO4EfKyJ7X3d5QWfQ" target="_1PDm0gO4EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_1QLBIAO4EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QLBIQO4EfKyJ7X3d5QWfQ" x="3"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QLBIgO4EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QLBIwO4EfKyJ7X3d5QWfQ" x="1" y="14"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QLBJAO4EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QLBJQO4EfKyJ7X3d5QWfQ" x="4" y="16"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1QKaEwO4EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1QKaFAO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1QKaFQO4EfKyJ7X3d5QWfQ" points="[-31, -2, 329, 12]$[-174, -7, 186, 7]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QLoMAO4EfKyJ7X3d5QWfQ" id="(0.11191335740072202,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QLoMQO4EfKyJ7X3d5QWfQ" id="(0.5013404825737265,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_1QMPQAO4EfKyJ7X3d5QWfQ" type="4001" element="_1OQ8oAO4EfKyJ7X3d5QWfQ" source="_1PVTowO4EfKyJ7X3d5QWfQ" target="_1PHRMAO4EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_1QNdYAO4EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QNdYQO4EfKyJ7X3d5QWfQ" x="6" y="11"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QNdYgO4EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QNdYwO4EfKyJ7X3d5QWfQ" x="8" y="-6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QOEcAO4EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QOEcQO4EfKyJ7X3d5QWfQ" x="4" y="-8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1QMPQQO4EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1QMPQgO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1QMPQwO4EfKyJ7X3d5QWfQ" points="[-43, -6, 537, 70]$[-570, -75, 10, 1]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QPSkAO4EfKyJ7X3d5QWfQ" id="(0.16226415094339622,0.5)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QPSkQO4EfKyJ7X3d5QWfQ" id="(0.9731903485254692,0.5)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_1QPSkgO4EfKyJ7X3d5QWfQ" type="4001" element="_1ORjsAO4EfKyJ7X3d5QWfQ" source="_1PXv4AO4EfKyJ7X3d5QWfQ" target="_1PJGYAO4EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_1QP5oAO4EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QP5oQO4EfKyJ7X3d5QWfQ" x="8" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QP5ogO4EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QP5owO4EfKyJ7X3d5QWfQ" x="-5" y="-8"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_1QP5pAO4EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_1QP5pQO4EfKyJ7X3d5QWfQ" x="-3" y="-6"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_1QPSkwO4EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_1QPSlAO4EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_1QPSlQO4EfKyJ7X3d5QWfQ" points="[-14, -11, 160, 123]$[-157, -121, 17, 13]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QQgsAO4EfKyJ7X3d5QWfQ" id="(0.05054151624548736,0.7777777777777778)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_1QQgsQO4EfKyJ7X3d5QWfQ" id="(0.9544235924932976,0.1111111111111111)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_8eyKcAOYEfKpb4s9oR5dYA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_8ez_oAOYEfKpb4s9oR5dYA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_LqwlYAOZEfKpb4s9oR5dYA" name="Arduino Uno">
+      <target xmi:type="metamodel:Board" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board"/>
+      <semanticElements xmi:type="metamodel:Board" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_Lq1d4AOZEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DCNKcAO1EfKo6-o2ebMkXg" name="Digital Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DCOYkAO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NYy4AO4EfKyJ7X3d5QWfQ" name="D2 - DIGITAL_IN" incomingEdges="_1OHLoAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1NgHoAO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NlAIAO4EfKyJ7X3d5QWfQ" name="D8 - DIGITAL_OUT" incomingEdges="_1OPHcgO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.1"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.1"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1NlAIQO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NlnMQO4EfKyJ7X3d5QWfQ" name="D9 - DIGITAL_OUT" incomingEdges="_1OPuhAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.2"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.2"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1NmOQAO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1Nm1UAO4EfKyJ7X3d5QWfQ" name="D10 - DIGITAL_OUT" incomingEdges="_1OQ8oAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.3"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.3"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1Nm1UQO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']"/>
+        </ownedDiagramElements>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NncYAO4EfKyJ7X3d5QWfQ" name="D11 - DIGITAL_OUT" incomingEdges="_1ORjsAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.4"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@board/@pinGroups.0/@pins.4"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1NncYQO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_RgqE8AOdEfKpb4s9oR5dYA" name="PedestrianButton - DIGITAL_SENSOR">
+      <target xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0"/>
+      <semanticElements xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_RgqE8QOdEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DCp2YAO1EfKo6-o2ebMkXg" name="Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DCqdcAO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NuxIAO4EfKyJ7X3d5QWfQ" name="Signal - 2 - DIGITAL_IN" outgoingEdges="_1OHLoAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.0/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1Nv_QAO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_TKkpEAOdEfKpb4s9oR5dYA" name="GreenLED - DIGITAL_ACTOR">
+      <target xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1"/>
+      <semanticElements xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_TKkpEQOdEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DC2qsAO1EfKo6-o2ebMkXg" name="Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DC2qsQO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NxNYgO4EfKyJ7X3d5QWfQ" name="Signal - 8 - DIGITAL_OUT" outgoingEdges="_1OPHcgO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.1/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1Nx0cAO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_UPUDkAOdEfKpb4s9oR5dYA" name="YellowLED - DIGITAL_ACTOR">
+      <target xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2"/>
+      <semanticElements xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_UPUDkQOdEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DDC38AO1EfKo6-o2ebMkXg" name="Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DDC38QO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1NzCkAO4EfKyJ7X3d5QWfQ" name="Signal - 9 - DIGITAL_OUT" outgoingEdges="_1OPuhAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.2/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1NzCkQO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_VbPEIAOdEfKpb4s9oR5dYA" name="RedLED - DIGITAL_ACTOR">
+      <target xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3"/>
+      <semanticElements xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_VbPEIQOdEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DDI-kAO1EfKo6-o2ebMkXg" name="Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DDJloAO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1N3UAAO4EfKyJ7X3d5QWfQ" name="Signal - 10 - DIGITAL_OUT" outgoingEdges="_1OQ8oAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.3/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1N37EAO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_YnGjMAOdEfKpb4s9oR5dYA" name="Buzzer - DIGITAL_ACTOR">
+      <target xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4"/>
+      <semanticElements xmi:type="metamodel:Component" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_YnHKQAOdEfKpb4s9oR5dYA" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <labelFormat>bold</labelFormat>
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']"/>
+      <ownedDiagramElements xmi:type="diagram:DNodeContainer" uid="_DDNQAAO1EfKo6-o2ebMkXg" name="Pins">
+        <target xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4/@pinGroups.0"/>
+        <semanticElements xmi:type="metamodel:PinGroup" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4/@pinGroups.0"/>
+        <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_DDNQAQO1EfKo6-o2ebMkXg" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+          <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']"/>
+        <ownedDiagramElements xmi:type="diagram:DNode" uid="_1N5JMAO4EfKyJ7X3d5QWfQ" name="Signal - 11 - DIGITAL_OUT" outgoingEdges="_1ORjsAO4EfKyJ7X3d5QWfQ" width="3" height="3" resizeKind="NSEW">
+          <target xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4/@pinGroups.0/@pins.0"/>
+          <semanticElements xmi:type="metamodel:Pin" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@components.4/@pinGroups.0/@pins.0"/>
+          <ownedStyle xmi:type="diagram:Square" uid="_1N5JMQO4EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+            <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']/@style"/>
+          </ownedStyle>
+          <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']"/>
+        </ownedDiagramElements>
+      </ownedDiagramElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1OHLoAO4EfKyJ7X3d5QWfQ" sourceNode="_1NuxIAO4EfKyJ7X3d5QWfQ" targetNode="_1NYy4AO4EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.0"/>
+      <semanticElements xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1ON5UAO4EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1OOgYAO4EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1OPHcgO4EfKyJ7X3d5QWfQ" sourceNode="_1NxNYgO4EfKyJ7X3d5QWfQ" targetNode="_1NlAIAO4EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.1"/>
+      <semanticElements xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.1"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1OPugAO4EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1OPugQO4EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1OPuhAO4EfKyJ7X3d5QWfQ" sourceNode="_1NzCkAO4EfKyJ7X3d5QWfQ" targetNode="_1NlnMQO4EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.2"/>
+      <semanticElements xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.2"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1OQVkAO4EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1OQVkQO4EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1OQ8oAO4EfKyJ7X3d5QWfQ" sourceNode="_1N3UAAO4EfKyJ7X3d5QWfQ" targetNode="_1Nm1UAO4EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.3"/>
+      <semanticElements xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.3"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1OQ8oQO4EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1OQ8ogO4EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_1ORjsAO4EfKyJ7X3d5QWfQ" sourceNode="_1N5JMAO4EfKyJ7X3d5QWfQ" targetNode="_1NncYAO4EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.4"/>
+      <semanticElements xmi:type="metamodel:Connection" href="ZebraCrossingSystem.metamodel#//@systemStructure.0/@connections.4"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_1ORjsQO4EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_1ORjsgO4EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_8ZIOYAOYEfKpb4s9oR5dYA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer"/>
+    <target xmi:type="metamodel:SystemStructure" href="ZebraCrossingSystem.metamodel#//@systemStructure.0"/>
+  </diagram:DSemanticDiagram>
+  <diagram:DSemanticDiagram uid="_8fWyMAOYEfKpb4s9oR5dYA">
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_8fZOcAOYEfKpb4s9oR5dYA" source="GMF_DIAGRAMS">
+      <data xmi:type="notation:Diagram" xmi:id="_8fZOcQOYEfKpb4s9oR5dYA" type="Sirius" element="_8fWyMAOYEfKpb4s9oR5dYA" measurementUnit="Pixel">
+        <children xmi:type="notation:Node" xmi:id="_77rk8AO6EfKyJ7X3d5QWfQ" type="2003" element="_77UYkAO6EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_77szEAO6EfKyJ7X3d5QWfQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_77taIAO6EfKyJ7X3d5QWfQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_cyEMIAO7EfKyJ7X3d5QWfQ" type="3010" element="_cx6bIAO7EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_cyEMIQO7EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_cyEMIgO7EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_JJWDoAO8EfKyJ7X3d5QWfQ" type="3010" element="_JJM5sAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_JJWDoQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_JJWDogO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_NfbTEAO8EfKyJ7X3d5QWfQ" type="3010" element="_NfWakAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_NfbTEQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_NfbTEgO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_PUsyoAO8EfKyJ7X3d5QWfQ" type="3010" element="_PUmsAAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_PUsyoQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_PUsyogO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_77taIQO6EfKyJ7X3d5QWfQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_77taIgO6EfKyJ7X3d5QWfQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_77rk8QO6EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_77rk8gO6EfKyJ7X3d5QWfQ" x="324" y="156" width="303" height="195"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="__Ojq8AO6EfKyJ7X3d5QWfQ" type="2003" element="__OXdsAO6EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="__Ojq8wO6EfKyJ7X3d5QWfQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="__Ojq9AO6EfKyJ7X3d5QWfQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_fMqw4AO8EfKyJ7X3d5QWfQ" type="3010" element="_fMiOAAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_fMqw4QO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_fMqw4gO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_hUNFIAO8EfKyJ7X3d5QWfQ" type="3010" element="_hUFwYAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_hUNFIQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_hUNFIgO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_i-p0wwO8EfKyJ7X3d5QWfQ" type="3010" element="_i-jHEAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_i-p0xAO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_i-p0xQO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_ktq7UAO8EfKyJ7X3d5QWfQ" type="3010" element="_ktk0sAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_ktq7UQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_ktq7UgO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="__Ojq9QO6EfKyJ7X3d5QWfQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="__Ojq9gO6EfKyJ7X3d5QWfQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="__Ojq8QO6EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="__Ojq8gO6EfKyJ7X3d5QWfQ" x="792" y="48" width="279" height="195"/>
+        </children>
+        <children xmi:type="notation:Node" xmi:id="_At1FUAO7EfKyJ7X3d5QWfQ" type="2003" element="_AthjUAO7EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_At1FUwO7EfKyJ7X3d5QWfQ" type="5007"/>
+          <children xmi:type="notation:Node" xmi:id="_At1sYAO7EfKyJ7X3d5QWfQ" type="7004">
+            <children xmi:type="notation:Node" xmi:id="_m3uYEQO8EfKyJ7X3d5QWfQ" type="3010" element="_m3oRcAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_m3uYEgO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_m3uYEwO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_td2XgAO8EfKyJ7X3d5QWfQ" type="3010" element="_tdvCwAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_td2XgQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_td2XggO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_vMayIAO8EfKyJ7X3d5QWfQ" type="3010" element="_vMUEcAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_vMayIQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_vMayIgO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <children xmi:type="notation:Node" xmi:id="_wrQHpAO8EfKyJ7X3d5QWfQ" type="3010" element="_wrKBAAO8EfKyJ7X3d5QWfQ">
+              <styles xmi:type="notation:FontStyle" xmi:id="_wrQHpQO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+              <layoutConstraint xmi:type="notation:Location" xmi:id="_wrQHpgO8EfKyJ7X3d5QWfQ"/>
+            </children>
+            <styles xmi:type="notation:SortingStyle" xmi:id="_At1sYQO7EfKyJ7X3d5QWfQ"/>
+            <styles xmi:type="notation:FilteringStyle" xmi:id="_At1sYgO7EfKyJ7X3d5QWfQ"/>
+          </children>
+          <styles xmi:type="notation:ShapeStyle" xmi:id="_At1FUQO7EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <layoutConstraint xmi:type="notation:Bounds" xmi:id="_At1FUgO7EfKyJ7X3d5QWfQ" x="786" y="336" width="291" height="195"/>
+        </children>
+        <styles xmi:type="notation:DiagramStyle" xmi:id="_8fZOcgOYEfKpb4s9oR5dYA"/>
+        <edges xmi:type="notation:Edge" xmi:id="_-2dCEAO8EfKyJ7X3d5QWfQ" type="4001" element="_-2T4IAO8EfKyJ7X3d5QWfQ" source="_77rk8AO6EfKyJ7X3d5QWfQ" target="__Ojq8AO6EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_-2dCFAO8EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-2dCFQO8EfKyJ7X3d5QWfQ" x="3" y="-14"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-2dpIAO8EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-2dpIQO8EfKyJ7X3d5QWfQ" x="-3" y="4"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_-2dpIgO8EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_-2dpIwO8EfKyJ7X3d5QWfQ" x="-3" y="8"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_-2dCEQO8EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_-2dCEgO8EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_-2dCEwO8EfKyJ7X3d5QWfQ" points="[2, -2, -173, 112]$[169, -111, -6, 3]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-2dpJAO8EfKyJ7X3d5QWfQ" id="(0.9933554817275747,0.30569948186528495)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_-2dpJQO8EfKyJ7X3d5QWfQ" id="(0.021660649819494584,0.27461139896373055)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_FPuRQAO9EfKyJ7X3d5QWfQ" type="4001" element="_FPmVdAO9EfKyJ7X3d5QWfQ" source="__Ojq8AO6EfKyJ7X3d5QWfQ" target="_At1FUAO7EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_FPuRRAO9EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FPuRRQO9EfKyJ7X3d5QWfQ" x="-1" y="-6"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FPu4UAO9EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FPu4UQO9EfKyJ7X3d5QWfQ" y="7"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_FPu4UgO9EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_FPu4UwO9EfKyJ7X3d5QWfQ" y="7"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_FPuRQQO9EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_FPuRQgO9EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_FPuRQwO9EfKyJ7X3d5QWfQ" points="[6, 2, -1, -103]$[6, 97, -1, -8]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FPu4VAO9EfKyJ7X3d5QWfQ" id="(0.48375451263537905,0.9896373056994818)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_FPu4VQO9EfKyJ7X3d5QWfQ" id="(0.5086505190311419,0.04145077720207254)"/>
+        </edges>
+        <edges xmi:type="notation:Edge" xmi:id="_G92nAAO9EfKyJ7X3d5QWfQ" type="4001" element="_G9tdFAO9EfKyJ7X3d5QWfQ" source="_At1FUAO7EfKyJ7X3d5QWfQ" target="_77rk8AO6EfKyJ7X3d5QWfQ">
+          <children xmi:type="notation:Node" xmi:id="_G93OEAO9EfKyJ7X3d5QWfQ" type="6001">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G93OEQO9EfKyJ7X3d5QWfQ" x="-3" y="-9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_G93OEgO9EfKyJ7X3d5QWfQ" type="6002">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G93OEwO9EfKyJ7X3d5QWfQ" x="6" y="9"/>
+          </children>
+          <children xmi:type="notation:Node" xmi:id="_G93OFAO9EfKyJ7X3d5QWfQ" type="6003">
+            <layoutConstraint xmi:type="notation:Bounds" xmi:id="_G93OFQO9EfKyJ7X3d5QWfQ" x="7" y="9"/>
+          </children>
+          <styles xmi:type="notation:ConnectorStyle" xmi:id="_G92nAQO9EfKyJ7X3d5QWfQ"/>
+          <styles xmi:type="notation:FontStyle" xmi:id="_G92nAgO9EfKyJ7X3d5QWfQ" fontName="Segoe UI" fontHeight="12"/>
+          <bendpoints xmi:type="notation:RelativeBendpoints" xmi:id="_G92nAwO9EfKyJ7X3d5QWfQ" points="[-4, -4, 161, 155]$[-165, -159, 0, 0]"/>
+          <sourceAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G93OFgO9EfKyJ7X3d5QWfQ" id="(0.01384083044982699,0.5751295336787565)"/>
+          <targetAnchor xmi:type="notation:IdentityAnchor" xmi:id="_G93OFwO9EfKyJ7X3d5QWfQ" id="(1.0,0.6839378238341969)"/>
+        </edges>
+      </data>
+    </ownedAnnotationEntries>
+    <ownedAnnotationEntries xmi:type="description:AnnotationEntry" uid="_8fhKQAOYEfKpb4s9oR5dYA" source="DANNOTATION_CUSTOMIZATION_KEY">
+      <data xmi:type="diagram:ComputedStyleDescriptionRegistry" uid="_8fhKQQOYEfKpb4s9oR5dYA"/>
+    </ownedAnnotationEntries>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_77UYkAO6EfKyJ7X3d5QWfQ" name="State_VehicleGreen - 0 ms" outgoingEdges="_-2T4IAO8EfKyJ7X3d5QWfQ" incomingEdges="_G9tdFAO9EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0"/>
+      <semanticElements xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_77Xb4AO6EfKyJ7X3d5QWfQ" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_cx6bIAO7EfKyJ7X3d5QWfQ" name="GreenLED = true">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.0"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_cx6bIQO7EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_JJM5sAO8EfKyJ7X3d5QWfQ" name="YellowLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.1"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_JJNgwAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_NfWakAO8EfKyJ7X3d5QWfQ" name="RedLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.2"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.2"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_NfWakQO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_PUmsAAO8EfKyJ7X3d5QWfQ" name="Buzzer = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.3"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@outputs.3"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_PUnTEAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="__OXdsAO6EfKyJ7X3d5QWfQ" name="State_VehicleYellow - 2000 ms" outgoingEdges="_FPmVdAO9EfKyJ7X3d5QWfQ" incomingEdges="_-2T4IAO8EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1"/>
+      <semanticElements xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="__OYEwAO6EfKyJ7X3d5QWfQ" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_fMiOAAO8EfKyJ7X3d5QWfQ" name="GreenLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.0"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_fMi1EAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_hUFwYAO8EfKyJ7X3d5QWfQ" name="YellowLED = true">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.1"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_hUGXcAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_i-jHEAO8EfKyJ7X3d5QWfQ" name="RedLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.2"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.2"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_i-juIAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_ktk0sAO8EfKyJ7X3d5QWfQ" name="Buzzer = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.3"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@outputs.3"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_ktk0sQO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DNodeList" uid="_AthjUAO7EfKyJ7X3d5QWfQ" name="State_PedestrianWalk - 5000 ms" outgoingEdges="_G9tdFAO9EfKyJ7X3d5QWfQ" incomingEdges="_FPmVdAO9EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2"/>
+      <semanticElements xmi:type="metamodel:TrafficState" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2"/>
+      <ownedStyle xmi:type="diagram:FlatContainerStyle" uid="_AtiKYAO7EfKyJ7X3d5QWfQ" labelSize="12" borderSize="1" borderSizeComputationExpression="1">
+        <description xmi:type="style:FlatContainerStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@style"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:ContainerMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']"/>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_m3oRcAO8EfKyJ7X3d5QWfQ" name="GreenLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.0"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.0"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_m3oRcQO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_tdvCwAO8EfKyJ7X3d5QWfQ" name="YellowLED = false">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.1"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.1"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_tdvp0AO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_vMUEcAO8EfKyJ7X3d5QWfQ" name="RedLED = true">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.2"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.2"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_vMUEcQO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+      <ownedElements xmi:type="diagram:DNodeListElement" uid="_wrKBAAO8EfKyJ7X3d5QWfQ" name="Buzzer = true">
+        <target xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.3"/>
+        <semanticElements xmi:type="metamodel:SignalOutput" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@outputs.3"/>
+        <ownedStyle xmi:type="diagram:Square" uid="_wrKoEAO8EfKyJ7X3d5QWfQ" labelSize="12" labelPosition="node">
+          <description xmi:type="style:SquareDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']/@style"/>
+        </ownedStyle>
+        <actualMapping xmi:type="description_1:NodeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']"/>
+      </ownedElements>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_-2T4IAO8EfKyJ7X3d5QWfQ" sourceNode="_77UYkAO6EfKyJ7X3d5QWfQ" targetNode="__OXdsAO6EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@transitions.0"/>
+      <semanticElements xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.0/@transitions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_-2UfMAO8EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_-2UfMQO8EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_FPmVdAO9EfKyJ7X3d5QWfQ" sourceNode="__OXdsAO6EfKyJ7X3d5QWfQ" targetNode="_AthjUAO7EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@transitions.0"/>
+      <semanticElements xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.1/@transitions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_FPm8gAO9EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_FPm8gQO9EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']"/>
+    </ownedDiagramElements>
+    <ownedDiagramElements xmi:type="diagram:DEdge" uid="_G9tdFAO9EfKyJ7X3d5QWfQ" sourceNode="_AthjUAO7EfKyJ7X3d5QWfQ" targetNode="_77UYkAO6EfKyJ7X3d5QWfQ">
+      <target xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@transitions.0"/>
+      <semanticElements xmi:type="metamodel:StateTransition" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0/@states.2/@transitions.0"/>
+      <ownedStyle xmi:type="diagram:EdgeStyle" uid="_G9tdFQO9EfKyJ7X3d5QWfQ" size="2">
+        <description xmi:type="style:EdgeStyleDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']/@style"/>
+        <centerLabelStyle xmi:type="diagram:CenterLabelStyle" uid="_G9tdFgO9EfKyJ7X3d5QWfQ" labelSize="12"/>
+      </ownedStyle>
+      <actualMapping xmi:type="description_1:EdgeMapping" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']"/>
+    </ownedDiagramElements>
+    <description xmi:type="description_1:DiagramDescription" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']"/>
+    <filterVariableHistory xmi:type="diagram:FilterVariableHistory" uid="_8fWyMQOYEfKpb4s9oR5dYA"/>
+    <activatedLayers xmi:type="description_1:Layer" href="platform:/plugin/PedestrianTrafficDSL.design/description/PedestrianTrafficDSL.odesign#//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer"/>
+    <target xmi:type="metamodel:SystemBehavior" href="ZebraCrossingSystem.metamodel#//@systemBehavior.0"/>
+  </diagram:DSemanticDiagram>
+</xmi:XMI>

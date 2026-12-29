@@ -1,0 +1,221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<description:Group xmi:version="2.0" xmlns:xmi="http://www.omg.org/XMI" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:description="http://www.eclipse.org/sirius/description/1.1.0" xmlns:description_1="http://www.eclipse.org/sirius/diagram/description/1.1.0" xmlns:style="http://www.eclipse.org/sirius/diagram/description/style/1.1.0" xmlns:tool="http://www.eclipse.org/sirius/diagram/description/tool/1.1.0" xmlns:tool_1="http://www.eclipse.org/sirius/description/tool/1.1.0" xmlns:validation="http://www.eclipse.org/sirius/description/validation/1.1.0" name="PedestrianTrafficDSL" version="12.0.0.2017041100">
+  <ownedViewpoints name="PedestrianTrafficDSLViewpoint" label="Pedestrian Traffic DSL" modelFileExtension="metamodel">
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="StructureDiagram" label="Structure Diagram" initialisation="true" domainClass="metamodel::SystemStructure" enablePopupBars="true">
+      <metamodel href="../../PedestrianTrafficDSL.metamodel/model/metamodel.ecore#/"/>
+      <validationSet name="StructureValidation">
+        <ownedRules xsi:type="validation:SemanticValidationRule" name="componentHasPin" label="Every component has a pin" level="ERROR" message="Every component must have at least one pin." targetClass="metamodel::Component">
+          <audits auditExpression="aql:self.pinGroups.pins->notEmpty()"/>
+        </ownedRules>
+        <ownedRules xsi:type="validation:SemanticValidationRule" name="uniqueBoardPins" label="Board pin numbers are unique" level="ERROR" message="Board pin numbers must be unique." targetClass="metamodel::SystemStructure">
+          <audits auditExpression="aql:self.board->first().pinGroups.pins.pinNr->size() = self.board->first().pinGroups.pins.pinNr->asSet()->size()"/>
+        </ownedRules>
+      </validationSet>
+      <defaultLayer name="Default">
+        <edgeMappings name="ConnectionEdge" label="Connection" semanticCandidatesExpression="aql:self.connections" sourceMapping="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode'] //@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']" targetMapping="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode'] //@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']" targetFinderExpression="aql:self.target" sourceFinderExpression="aql:self.src" domainClass="metamodel::Connection" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <containerMappings name="BoardContainer" label="Board" semanticCandidatesExpression="aql:self.board" domainClass="metamodel::Board">
+          <subContainerMappings name="BoardPinGroupContainer" label="Board Pin Group" semanticCandidatesExpression="aql:self.pinGroups" domainClass="metamodel::PinGroup">
+            <subNodeMappings name="BoardPinNode" label="Board Pin" semanticCandidatesExpression="aql:self.pins" domainClass="metamodel::Pin">
+              <style xsi:type="style:SquareDescription" labelSize="12" labelExpression="aql:self.name + ' - ' + self.type" labelPosition="node" resizeKind="NSEW">
+                <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+              </style>
+            </subNodeMappings>
+            <style xsi:type="style:FlatContainerStyleDescription" borderSizeComputationExpression="1" labelSize="12">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+              <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+            </style>
+          </subContainerMappings>
+          <style xsi:type="style:FlatContainerStyleDescription" borderSizeComputationExpression="1" labelSize="12">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelFormat>bold</labelFormat>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+        </containerMappings>
+        <containerMappings name="ComponentContainer" label="Component" semanticCandidatesExpression="aql:self.components" domainClass="metamodel::Component">
+          <subContainerMappings name="ComponentPinGroupContainer" label="Component Pin Group" semanticCandidatesExpression="aql:self.pinGroups" domainClass="metamodel::PinGroup">
+            <subNodeMappings name="ComponentPinNode" label="Component Pin" semanticCandidatesExpression="aql:self.pins" domainClass="metamodel::Pin">
+              <style xsi:type="style:SquareDescription" labelSize="12" labelExpression="aql:self.name + ' - ' + self.pinNr + ' - ' + self.type" labelPosition="node" resizeKind="NSEW">
+                <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+                <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+              </style>
+            </subNodeMappings>
+            <style xsi:type="style:FlatContainerStyleDescription" borderSizeComputationExpression="1" labelSize="12">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+              <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+            </style>
+          </subContainerMappings>
+          <style xsi:type="style:FlatContainerStyleDescription" borderSizeComputationExpression="1" labelSize="12" labelExpression="aql:self.name + ' - ' + self.type">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelFormat>bold</labelFormat>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+        </containerMappings>
+        <toolSections name="StructureTools" label="Structure">
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="CreateBoard" label="Create Board" containerMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::Board" referenceName="board">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'Arduino Uno'"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="CreateComponent" label="Create Component" containerMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::Component" referenceName="components">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'New Component'"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="CreateBoardPinGroup" label="Create Board Pin Group" containerMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::PinGroup" referenceName="pinGroups">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'Pins'"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="CreateComponentPinGroup" label="Create Component Pin Group" containerMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::PinGroup" referenceName="pinGroups">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'Pins'"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreateBoardPin" label="Create Board Pin" nodeMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='BoardContainer']/@subContainerMappings[name='BoardPinGroupContainer']/@subNodeMappings[name='BoardPinNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::Pin" referenceName="pins">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'Pin'"/>
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="pinNr" valueExpression="aql:0"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreateComponentPin" label="Create Component Pin" nodeMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@containerMappings[name='ComponentContainer']/@subContainerMappings[name='ComponentPinGroupContainer']/@subNodeMappings[name='ComponentPinNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::Pin" referenceName="pins">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'Pin'"/>
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="pinNr" valueExpression="aql:0"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="CreateConnection" label="Create Connection" edgeMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='StructureDiagram']/@defaultLayer/@edgeMappings[name='ConnectionEdge']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:ChangeContext" browseExpression="aql:source.eContainer().eContainer().eContainer()">
+                <subModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::Connection" referenceName="connections">
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="src" valueExpression="aql:source"/>
+                  <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="aql:target"/>
+                </subModelOperations>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedRepresentations xsi:type="description_1:DiagramDescription" name="BehaviorDiagram" label="Behavior Diagram" initialisation="true" domainClass="metamodel::SystemBehavior" enablePopupBars="true">
+      <metamodel href="../../PedestrianTrafficDSL.metamodel/model/metamodel.ecore#/"/>
+      <validationSet name="BehaviorValidation">
+        <ownedRules xsi:type="validation:SemanticValidationRule" name="oneInitialState" label="Exactly one initial state" level="ERROR" message="Exactly one state must be initial." targetClass="metamodel::SystemBehavior">
+          <audits auditExpression="aql:self.states->select(isInitial)->size() = 1"/>
+        </ownedRules>
+        <ownedRules xsi:type="validation:SemanticValidationRule" name="stateHasTransition" label="Every state has a transition" level="ERROR" message="Every state must have at least one outgoing transition." targetClass="metamodel::TrafficState">
+          <audits auditExpression="aql:self.transitions->notEmpty()"/>
+        </ownedRules>
+        <ownedRules xsi:type="validation:SemanticValidationRule" name="stateHasOutputs" label="Every state has outputs" level="WARNING" message="Every state should define signal outputs." targetClass="metamodel::TrafficState">
+          <audits auditExpression="aql:self.outputs->notEmpty()"/>
+        </ownedRules>
+      </validationSet>
+      <defaultLayer name="Default">
+        <edgeMappings name="StateTransitionEdge" label="State Transition" semanticCandidatesExpression="aql:self.states.transitions" sourceMapping="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']" targetMapping="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']" targetFinderExpression="aql:self.target" sourceFinderExpression="aql:self.eContainer()" domainClass="metamodel::StateTransition" useDomainElement="true">
+          <style sizeComputationExpression="2">
+            <strokeColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            <centerLabelStyleDescription labelSize="12" labelExpression="aql:if self.onButtonPress then 'button press' else 'after delay' endif">
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            </centerLabelStyleDescription>
+          </style>
+        </edgeMappings>
+        <containerMappings name="TrafficStateContainer" label="Traffic State" semanticCandidatesExpression="aql:self.states" domainClass="metamodel::TrafficState" childrenPresentation="List">
+          <subNodeMappings name="SignalOutputNode" label="Signal Output" semanticCandidatesExpression="aql:self.outputs" domainClass="metamodel::SignalOutput">
+            <style xsi:type="style:SquareDescription" labelSize="12" labelExpression="aql:if self.actuator &lt;> null then self.actuator.name else 'No actuator' endif + ' = ' + self.value" labelPosition="node" resizeKind="NSEW">
+              <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+              <color xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='gray']"/>
+            </style>
+          </subNodeMappings>
+          <style xsi:type="style:FlatContainerStyleDescription" borderSizeComputationExpression="1" labelSize="12" labelExpression="aql:self.name + ' - ' + self.durationMs + ' ms'">
+            <borderColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <labelFormat>bold</labelFormat>
+            <labelColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='black']"/>
+            <backgroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='white']"/>
+            <foregroundColor xsi:type="description:SystemColor" href="environment:/viewpoint#//@systemColors/@entries[name='light_gray']"/>
+          </style>
+        </containerMappings>
+        <toolSections name="BehaviorTools" label="Behavior">
+          <ownedTools xsi:type="tool:ContainerCreationDescription" name="CreateTrafficState" label="Create Traffic State" containerMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::TrafficState" referenceName="states">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="name" valueExpression="aql:'New State'"/>
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="durationMs" valueExpression="aql:0"/>
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="isInitial" valueExpression="aql:false"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:NodeCreationDescription" name="CreateSignalOutput" label="Create Signal Output" nodeMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@containerMappings[name='TrafficStateContainer']/@subNodeMappings[name='SignalOutputNode']">
+            <variable name="container"/>
+            <viewVariable name="containerView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::SignalOutput" referenceName="outputs">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="value" valueExpression="aql:false"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+          <ownedTools xsi:type="tool:EdgeCreationDescription" name="CreateTransition" label="Create Transition" edgeMappings="//@ownedViewpoints[name='PedestrianTrafficDSLViewpoint']/@ownedRepresentations[name='BehaviorDiagram']/@defaultLayer/@edgeMappings[name='StateTransitionEdge']">
+            <sourceVariable name="source"/>
+            <targetVariable name="target"/>
+            <sourceViewVariable name="sourceView"/>
+            <targetViewVariable name="targetView"/>
+            <initialOperation>
+              <firstModelOperations xsi:type="tool_1:CreateInstance" typeName="metamodel::StateTransition" referenceName="transitions">
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="target" valueExpression="aql:target"/>
+                <subModelOperations xsi:type="tool_1:SetValue" featureName="onButtonPress" valueExpression="aql:false"/>
+              </firstModelOperations>
+            </initialOperation>
+          </ownedTools>
+        </toolSections>
+      </defaultLayer>
+    </ownedRepresentations>
+    <ownedJavaExtensions qualifiedClassName="PedestrianTrafficDSL.design.Services"/>
+  </ownedViewpoints>
+</description:Group>
